@@ -1,0 +1,219 @@
+/* ===========================
+   MAIN BACKGROUND
+=========================== */
+
+.stApp{
+background:linear-gradient(135deg,#E3F2FD,#F8FAFC);
+font-family:'Segoe UI',sans-serif;
+}
+
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+section[data-testid="stSidebar"]{
+background:#0F172A;
+}
+
+section[data-testid="stSidebar"] *{
+color:white;
+}
+
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.stButton>button{
+background:#2563EB;
+color:white;
+border:none;
+border-radius:10px;
+height:45px;
+width:100%;
+font-size:16px;
+font-weight:bold;
+transition:.3s;
+}
+
+.stButton>button:hover{
+background:#1D4ED8;
+transform:scale(1.03);
+}
+
+
+/* ===========================
+   INPUT BOXES
+=========================== */
+
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox select,
+.stNumberInput input{
+
+border-radius:10px;
+
+border:1px solid #CBD5E1;
+}
+
+
+/* ===========================
+   METRIC BOXES
+=========================== */
+
+div[data-testid="metric-container"]{
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0px 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+/* ===========================
+   DATAFRAME
+=========================== */
+
+div[data-testid="stDataFrame"]{
+
+background:white;
+
+border-radius:15px;
+
+padding:10px;
+
+}
+
+
+/* ===========================
+   SUCCESS BOX
+=========================== */
+
+.stSuccess{
+
+border-radius:10px;
+
+}
+
+
+/* ===========================
+   WARNING BOX
+=========================== */
+
+.stWarning{
+
+border-radius:10px;
+
+}
+
+
+/* ===========================
+   ERROR BOX
+=========================== */
+
+.stError{
+
+border-radius:10px;
+
+}
+
+
+/* ===========================
+   HEADINGS
+=========================== */
+
+h1{
+
+color:#1E3A8A;
+
+font-weight:bold;
+
+}
+
+h2{
+
+color:#2563EB;
+
+}
+
+h3{
+
+color:#1D4ED8;
+
+}
+
+
+/* ===========================
+   HORIZONTAL LINE
+=========================== */
+
+hr{
+
+margin-top:25px;
+
+margin-bottom:25px;
+
+}
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.block-container{
+
+padding-top:2rem;
+
+padding-bottom:2rem;
+
+}
+
+
+/* ===========================
+   TABLE
+=========================== */
+
+table{
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+
+/* ===========================
+   ACCESSIBILITY & VISIBILITY OVERRIDES
+=========================== */
+
+/* Force dark text color on main panel elements to avoid invisible white text on light background */
+.stApp, .stApp p, .stApp label, .stApp li, .stApp span, .stApp h1, .stApp h2, .stApp h3 {
+    color: #1E293B !important;
+}
+
+/* Keep sidebar text white */
+section[data-testid="stSidebar"] *, 
+section[data-testid="stSidebar"] p, 
+section[data-testid="stSidebar"] span, 
+section[data-testid="stSidebar"] a {
+    color: #FFFFFF !important;
+}
+
+/* Keep button labels white */
+.stButton>button {
+    color: #FFFFFF !important;
+}
+
+/* Text inputs, selectboxes, textareas must have dark font */
+.stTextInput input, 
+.stTextArea textarea, 
+.stSelectbox select, 
+.stSelectbox div,
+.stNumberInput input {
+    color: #0F172A !important;
+}
